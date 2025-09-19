@@ -1,0 +1,5 @@
+{
+  "name": "AI Software Plan Generator",
+  "description": "Generate a detailed software development plan for your MERN stack project using AI. Simply describe your project, and get a comprehensive plan covering environment setup, project structure, coding standards, testing, deployment, and more.",
+  "requestFramePermissions": []
+}
